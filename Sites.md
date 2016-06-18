@@ -238,7 +238,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Thatch Arce aka 希夷先生](http://blankego.github.com/) ([source](https://github.com/blankego/blankego.github.com)) – An all-inclusive personal site, programming and hobbies, blog and aggregation of useful resources. （汝安知魚之樂，我知之濠上也）
 * [colaborativa corporate site](http://colaborativa.eu/) ([source](https://github.com/colaborativa/colaborativa.github.com)) – A complete port of our previous Drupal corporate website using Jekyll, highly modular design and complex scss layout, let us know what do you think!
 * [Miha Hribar](http://hribar.info) ([source](https://github.com/mihahribar/hribar.info)) – CTO of Toshl, professional hobbyist
-* [pH 7](http://ph-7.github.com) ([source](https://github.com/pH-7/ph-7.github.com)) – A personal website using jQuery, Twitter Bootstrap and of course *Jekyll*! It also uses Ajax to load pages
+* [pH 7](http://ph-7.github.io) ([source](https://github.com/pH-7/ph-7.github.io)) – A personal website using jQuery, Twitter Bootstrap and of course *Jekyll*! It also uses Ajax to load pages
 * [neocotic](http://neocotic.com) ([source](http://github.com/neocotic/neocotic.github.com))
 * [Jake Harding](http://thejakeharding.com) ([source](https://github.com/jharding/jharding.github.com))
 * [sbin.dk](http://sbin.dk) ([source](https://github.com/toin0u/sbin.dk)) – A personal website
