@@ -1003,4 +1003,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Alex Zhuang](http://www.zhuangyan.cn) ([source](https://github.com/zhuangyan/zhuangyan.github.com)) Personal blog.(Simplified Chinese, 简体中文)
 * [Ben Sanders](https://bensanders.me/) ([source](https://github.com/bensanders/bas)) Personal Blog
 * [Santuan](http://santuan.github.io/stn/) ([source](https://github.com/santuan/stn)) Personal Blog
-* [Keith Buhler](https://keithbuhler.com) ([source](https://github.com/keithbuhler/keithbuhler.github.io) Professional Website - Philosophy
+* [Keith Buhler](https://keithbuhler.com) ([source](https://github.com/keithbuhler/keithbuhler.github.io)) Professional Website - Philosophy
