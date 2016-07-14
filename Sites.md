@@ -63,7 +63,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Datakrup.com](http://www.datakrup.com/) – Ferhat Ziba’s personal blog ([source](http://github.com/fero46/datakrup.com)) – Theme inspired by textmate theme ‘midnight’.
 * [Christopher Sexton](http://fuzzymonk.com/) ([source](http://github.com/csexton/bai_si_bu_jie))
 * [Codeography.com](http://codeography.com/) ([source](http://github.com/csexton/csexton.github.com))
-* [Jim Myhrberg](http://jimeh.me/) ([source](http://github.com/jimeh/jimeh.me)) – Personal site and blog, using two jekyll projects together. One for the site, and one for the blog. Building and deployment done via a few simple rake tasks.
+* [Jim Myhrberg](http://jimeh.me/) ([source](https://github.com/jimeh/jimeh.github.io)) – Basic single-page personal website deployed using Github Pages.
 * [skim](http://skim.la/) ([source](http://sl4m.github.com/)) – Ruby, rails on windows environment.
 * [Zach Holman](http://zachholman.com/) ([source](https://github.com/holman/left)) – @holman blogs on Apple, Ruby, and startups. And bank robberies.
 * [27smiles](http://27smiles.com/) ([source](http://github.com/RichGuk/27smiles) / [Jekyll fork](http://github.com/RichGuk/jekyll)) – Personal blog of @RichGuk.
