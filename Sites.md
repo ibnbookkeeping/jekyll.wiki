@@ -1003,7 +1003,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Alex Zhuang](http://www.zhuangyan.cn) ([source](https://github.com/zhuangyan/zhuangyan.github.com)) Personal blog.(Simplified Chinese, 简体中文)
 * [Ben Sanders](https://bensanders.me/) ([source](https://github.com/bensanders/bas)) Personal Blog
 * [Santuan](http://santuan.github.io/stn/) ([source](https://github.com/santuan/stn)) Personal Blog
-* [Keith Buhler](https://keithbuhler.com) ([source](https://github.com/keithbuhler/keithbuhler.github.io)) Professional Website - Philosophy
+* [Keith Buhler](http://www.keithbuhler.com/) ([source](https://github.com/keithbuhler/keithbuhler.github.io)) Professional Website - Philosophy
 * [Mellow Views](http://mellowviews.com) ([source](https://github.com/mutsinzi/mutsinzi.github.io)) Art and Culture Website
 * [EMC](http://emengine.space) ([source](https://github.com/emengine/emengine.github.io)) Simple site using Bootstrap, Muut for comments, Bootstrap modal image popup, mathjax for math equations, google analytics for tracking and hotjar for heatmaps.
 * [Babji Chetty](https://bchetty.com) ([source](https://github.com/bchetty/bchetty.github.io)) - Simple, responsive site and blog built using Jekyll, Bootstrap, Font-Awesome, Google Fonts, etc
