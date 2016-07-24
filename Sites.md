@@ -1009,4 +1009,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Babji Chetty](https://bchetty.com) ([source](https://github.com/bchetty/bchetty.github.io)) - Simple, responsive site and blog built using Jekyll, Bootstrap, Font-Awesome, Google Fonts, etc
 * [11route.com](https://11route.com) ([source](https://github.com/ayastreb/11route)) - Travel Photo Blog. It's my bilingual blog with nice galleries and [PhotoSwipe](https://github.com/dimsemenov/PhotoSwipe) integration.
 * [Jekyll Maps Demo](https://ayastreb.github.io/jekyll-maps/) ([source](https://github.com/ayastreb/jekyll-maps/tree/gh-pages-src)) - Demo page for [Jekyll Maps](https://github.com/ayastreb/jekyll-maps) plugin.
-* [Sharad Shriram](https://ssharad.github.io)([source](https://github.com/ssharad/ssharad.github.io)) Simple Jekyll based website with Bootstrap for the landing page. Ths is the portfolio website and blog of Sharad Shriram.  
+* [Sharad Shriram](https://ssharad.github.io)([source](https://github.com/ssharad/ssharad.github.io)) - Simple Jekyll based website with Bootstrap for the landing page. Ths is the portfolio website and blog of Sharad Shriram.  
