@@ -1012,4 +1012,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Sharad Shriram](https://ssharad.github.io) ([source](https://github.com/ssharad/ssharad.github.io)) - Simple Jekyll based website with Bootstrap for the landing page. Ths is the portfolio website and blog of Sharad Shriram. 
 * [Reet Lago: writer of meaningful things](https://reetlago.github.io/) ([source](https://github.com/reetlago/reetlago.github.io)) Site featuring select works of Reet Lago, a once-in-a-blue-moon writer of stories, poems, lyrics or anything meaningful.
 * [git-secret](https://sobolevn.github.io/git-secret/) - A bash-tool to store your private data inside a git repository.
- 
+* [Utkarsh Gupta : Geek-Developer-Traveler](https://utkarshgpta.com) - Personal site and blog.
