@@ -1015,4 +1015,3 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Utkarsh Gupta : Geek-Developer-Traveler](https://utkarshgpta.com) - Personal site and blog.
 * [pixyzehn](http://pixyzehn.com/) ([source](https://github.com/pixyzehn/pixyzehn.github.io)) Personal Blog
 * [Martin Rotter](https://martinrotter.github.io/) ([source](https://github.com/martinrotter/martinrotter.github.io)) Personal website & blog
-* [Spines](https://www.spines.me) - Connected learning tool.
