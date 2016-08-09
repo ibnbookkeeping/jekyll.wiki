@@ -116,3 +116,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Violet - Minimal Home Page ([source](https://github.com/sergiokopplin/violet), [demo](https://koppl.in/violet/))
 * Labrador - Single page with blog ([source](https://github.com/donini/labrador-jekyll-theme), [demo](http://donini.me))
 * Jackal - Yet another minimal theme. ([source](https://github.com/clenemt/jackal), [demo](https://clenemt.github.io/jackal/))
+* StellarEnhanced ([source](https://github.com/auv-iitk/auv-iitk.github.io), [demo](http://auv-iitk.github.io/))
