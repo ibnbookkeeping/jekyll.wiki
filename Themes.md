@@ -81,7 +81,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Jekyll-Read - ([source](https://github.com/brijeshb42/Jekyll-Read), [demo](http://bitwiser.in/Jekyll-Read/))
 * Daryl - ([source](https://github.com/andrewcodes/daryl), [demo](http://daryl.andrewlee.name/))
 * Mangan is simple for GitHub User and Geek - ([source](https://github.com/dikiaap/mangan), [demo](https://blog.dikiaap.id))
-* Documentation theme for Jekyll - ([source](https://github.com/tomjohnson1492/documentation-theme-jekyll), [demo](http://idratherbewriting.com/documentation-theme-jekyll/mydoc/home.html))
+* Documentation theme for Jekyll - ([source](https://github.com/tomjohnson1492/documentation-theme-jekyll), [demo](http://idratherbewriting.com/documentation-theme-jekyll/))
 * Mailbox - ([source](https://github.com/JekyllWriter/blog), [demo](http://blog.jekyllwriter.com/))
 * Jekyll Clean Dark - ([source](https://github.com/streetturtle/jekyll-clean-dark), [demo](http://pavelmakhov.com/jekyll-clean-dark/))
 * jekyll-bootstrap-blog - ([source](https://github.com/waylau/jekyll-bootstrap-blog), [demo](http://www.waylau.com/))
