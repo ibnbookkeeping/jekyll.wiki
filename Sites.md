@@ -55,6 +55,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [senoj.net](http://www.senoj.net/) ([source](http://github.com/stephenjones/stephenjones.github.com)) – Stephen Jones’s personal blog.
 * [Codigo Ergo Sum](http://codigoergosum.com/) ([source](http://github.com/balinterdi/balinterdi.github.com)) – Balint Erdi’s personal tech blog.
 * [alpinegizmo.com](http://alpinegizmo.com/) ([source](http://github.com/alpinegizmo/alpinegizmo.com)) – David Anderson’s personal blog.
+* [h313.github.io](http://h313.github.io/) ([source](https://github.com/h313/h313.github.io)) - Haoda Wang's personal site.
 * [Neil Grogan](http://neil.grogan.ie/) ([source](http://github.com/dueyfinster/dueyfinster.github.com)) – Neil Grogan’s personal blog.
 * [Golf Application Server Documentation](http://golf.github.com/) ([source](http://github.com/golf/golf.github.com)) – Documentation for Golf app developers.
 * [Michael Bensoussan](http://mickeyben.com/) ([source](http://github.com/mickey/mickeyben)) – Personal blog.
