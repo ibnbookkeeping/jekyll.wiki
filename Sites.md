@@ -994,3 +994,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Martin Rotter](https://martinrotter.github.io/) ([source](https://github.com/martinrotter/martinrotter.github.io)) Personal website & blog
 * [Nicolas Hoizey](https://nicolas-hoizey.com/) ([source](https://github.com/nhoizey/nicolas-hoizey.com)) - Personal site and blog.
 * [Kaltura](https://vpaas.kaltura.com) ([source](https://github.com/kaltura/DeveloperPortalDocs)) - Kaltura VPaaS
+* [zazazack.github.io](https://zazazack.github.io) ([source](https://github.com/zazazack/zazazack.github.io)) - Personal site/blog
